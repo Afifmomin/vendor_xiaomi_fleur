@@ -26760,6 +26760,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libaudioclient_shim",
+                "libgui_shim",
                 "libbinder",
                 "libcutils",
                 "libgui",
